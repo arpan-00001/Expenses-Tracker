@@ -1,6 +1,6 @@
 # 💰 TeenTrack — Teenager Expense Tracker
 
-A modern, full-stack web application that helps teenagers understand where their money goes, track income and expenses, visualize spending habits, set budgets, and receive practical money-saving suggestions.
+A modern, full-stack web application that helps teenagers understand where their money goes, track income and expenses, visualize spending habits, set budgets, and receive practical money-saving suggestions. 
 
 ![Stack](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
 ![Stack](https://img.shields.io/badge/Express-000000?style=flat&logo=express)
